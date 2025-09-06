@@ -44,7 +44,7 @@ export class AuthService {
 
   static async login(credentials: LoginRequest): Promise<LoginResponse> {
     try {
-      const response = await fetch(`${this.API_BASE_URL}/api/users/login`, {
+      const response = await fetch(`${this.API_BASE_URL}/users/login`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
